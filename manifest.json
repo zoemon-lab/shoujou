@@ -1,0 +1,27 @@
+{
+  "name": "ショウジョウ｜賞状の差し込み印刷（縦書き・漢数字）",
+  "short_name": "ショウジョウ",
+  "description": "文例：賞状（順位）・賞状（金賞など）・皆勤賞・感謝状・修了証・認定証（級）・がんばったで賞（学級用）。中身：表題・上の行（種目や順位）・名前・敬称（殿／様／さん）・本文・日付・学校名・校長名。{名前}{種目}{順位} などの差し込み欄に、表",
+  "id": "/shoujou/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#b45309",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
